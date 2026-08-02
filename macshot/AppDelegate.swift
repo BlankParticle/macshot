@@ -508,11 +508,6 @@ class AppDelegate: NSObject, NSApplicationDelegate, SPUUpdaterDelegate {
     }
 
     func applicationShouldHandleReopen(_ sender: NSApplication, hasVisibleWindows flag: Bool) -> Bool {
-        // Re-launching macshot while it's running: show the menu bar icon
-        if UserDefaults.standard.bool(forKey: "hideMenuBarIcon") {
-            UserDefaults.standard.set(false, forKey: "hideMenuBarIcon")
-            setMenuBarIconVisible(true)
-        }
         // Only open settings if no windows are visible (e.g. pure menu-bar state).
         // If editor/video editor is already open, just bring the app to the front.
         if !flag {
@@ -1829,10 +1824,6 @@ class AppDelegate: NSObject, NSApplicationDelegate, SPUUpdaterDelegate {
 
 
     @objc private func handleShowAndOpenPrefs() {
-        if UserDefaults.standard.bool(forKey: "hideMenuBarIcon") {
-            UserDefaults.standard.set(false, forKey: "hideMenuBarIcon")
-            setMenuBarIconVisible(true)
-        }
         openSettings()
     }
 
