@@ -407,10 +407,9 @@ class AppDelegate: NSObject, NSApplicationDelegate {
     private func prewarmCapturePath() {
         // Warm the SCShareableContent cache (cheap, async).
         ScreenCaptureManager.prewarm()
-        // Build (or rebuild) the per-screen overlay controller pool. Each
-        // controller owns a permanent NSPanel; on hotkey we reuse it rather
-        // than creating fresh. This is what keeps captures fast — WindowServer
-        // caches composition state per-window, and reused windows stay hot.
+        // Pre-build the first set of overlay panels. They are released after
+        // each capture so full-screen WindowServer surfaces do not become part
+        // of the app's long-lived idle footprint.
         rebuildOverlayPool()
     }
 
@@ -428,25 +427,23 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         handleOpenURLs(urls)
     }
 
-    /// Persistent per-screen overlay controller pool. Held for the app's
-    /// lifetime so each panel's CGSWindow stays alive in WindowServer.
-    /// Rebuilt on screen-config change.
+    /// Per-session overlay controllers, keyed by screen.
     private var overlayControllerPool: [ObjectIdentifier: OverlayWindowController] = [:]
 
     private func rebuildOverlayPool() {
-        // Tear down stale controllers (screens removed, etc.) before rebuilding.
+        releaseOverlayPool()
+        for screen in NSScreen.screens {
+            let controller = OverlayWindowController(screen: screen)
+            overlayControllerPool[ObjectIdentifier(screen)] = controller
+            controller.warmPanel()
+        }
+    }
+
+    private func releaseOverlayPool() {
         for (_, controller) in overlayControllerPool {
             controller.tearDown()
         }
         overlayControllerPool.removeAll()
-        for screen in NSScreen.screens {
-            let controller = OverlayWindowController(screen: screen)
-            overlayControllerPool[ObjectIdentifier(screen)] = controller
-            // Warm the panel: brief invisible orderFront so WindowServer
-            // allocates the surface + composes one frame. This is what the
-            // first real capture would otherwise pay.
-            controller.warmPanel()
-        }
     }
 
     private func pooledController(for screen: NSScreen) -> OverlayWindowController {
@@ -635,10 +632,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         os_log(.fault, log: timingLog, "macshot terminating — thermalState=%d", ProcessInfo.processInfo.thermalState.rawValue)
         // Normal quit drains the recording writer and coordinated exports.
         // A force quit leaves the durable take in place.
-        for (_, controller) in overlayControllerPool {
-            controller.tearDown()
-        }
-        overlayControllerPool.removeAll()
+        releaseOverlayPool()
         HotkeyManager.shared.unregister()
         DistributedNotificationCenter.default().removeObserver(self)
         if macshotSignalLogFd >= 0 {
@@ -1835,8 +1829,9 @@ class AppDelegate: NSObject, NSApplicationDelegate {
                 controller.dismiss()
             }
             overlayControllers.removeAll()
+            releaseOverlayPool()
         }
-        captureTimingTrace?.mark("overlay controllers dismissed")
+        captureTimingTrace?.mark("overlay controllers released")
         isCapturing = false
         // Restore hidden thumbnails
         measureCaptureTiming("restore thumbnails") {
