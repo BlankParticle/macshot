@@ -30,7 +30,7 @@ class PermissionOnboardingController: NSWindowController {
     /// preflight still says no (see `AppDelegate.prepareToStartCapture`).
     private(set) static var didOpenScreenRecordingSettings = false
 
-    /// Sparkle records the first launch; the flag covers later grants.
+    /// `SUHasLaunchedBefore` is left over from Sparkle-era installs; the flag covers later grants.
     static func isReturningUser(_ defaults: UserDefaults = .standard) -> Bool {
         defaults.bool(forKey: grantedBeforeKey) || defaults.bool(forKey: "SUHasLaunchedBefore")
     }

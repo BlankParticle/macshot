@@ -142,7 +142,6 @@ brew install --cask macshot
 - **Snap alignment guides** — annotations snap to midlines and edges
 - **Liquid Glass theme** (macOS 26 Tahoe) — render toolbars, popovers, and HUDs as Apple's translucent Liquid Glass material
 - **Custom menu bar icon** — use the default, a built-in preset, or any SF Symbol
-- **Auto-updates** via Sparkle
 
 </details>
 
