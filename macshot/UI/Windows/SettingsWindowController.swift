@@ -59,6 +59,7 @@ class SettingsWindowController: NSWindowController, NSToolbarDelegate, NSWindowD
     private var copyPathAfterSaveCheckbox: NSButton!
     private var ocrActionPopup: NSPopUpButton!
     private var pinPlacementPopup: NSPopUpButton!
+    private var accurateOCRCheckbox: NSButton!
     private var copySoundCheckbox: NSButton!
     // rememberSelectionCheckbox removed — selection is always saved for "Capture Last Area"
     private var rememberToolCheckbox: NSButton!
@@ -804,6 +805,13 @@ class SettingsWindowController: NSWindowController, NSToolbarDelegate, NSWindowD
         ocrActionPopup.action = #selector(ocrActionChanged(_:))
 
         stack.addArrangedSubview(labeledRow(L("OCR & QR Capture:"), controls: [ocrActionPopup]))
+        stack.setCustomSpacing(6, after: stack.arrangedSubviews.last!)
+
+        accurateOCRCheckbox = NSButton(
+            checkboxWithTitle: L("Accurate OCR (slower)"),
+            target: self,
+            action: #selector(accurateOCRChanged(_:)))
+        stack.addArrangedSubview(indented(accurateOCRCheckbox))
         stack.setCustomSpacing(12, after: stack.arrangedSubviews.last!)
 
         // Checkboxes
@@ -2754,6 +2762,7 @@ class SettingsWindowController: NSWindowController, NSToolbarDelegate, NSWindowD
         }
         ocrActionPopup.selectItem(at: UserDefaults.standard.integer(forKey: "ocrAction"))
         pinPlacementPopup.selectItem(at: pinPlacementPopup.indexOfItem(withRepresentedObject: PinPlacement.current.rawValue))
+        accurateOCRCheckbox.state = UserDefaults.standard.bool(forKey: VisionOCR.accurateRecognitionKey) ? .on : .off
         captureMenuOrder = CaptureMenuItemID.orderedItems()
         rebuildCaptureMenuOrderRows()
 
@@ -2959,6 +2968,9 @@ class SettingsWindowController: NSWindowController, NSToolbarDelegate, NSWindowD
 
     @objc private func ocrActionChanged(_ sender: NSPopUpButton) {
         UserDefaults.standard.set(sender.indexOfSelectedItem, forKey: "ocrAction")
+    }
+    @objc private func accurateOCRChanged(_ sender: NSButton) {
+        UserDefaults.standard.set(sender.state == .on, forKey: VisionOCR.accurateRecognitionKey)
     }
     @objc private func saveActionChanged(_ sender: NSPopUpButton) {
         guard let raw = sender.selectedItem?.representedObject as? Int,

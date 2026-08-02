@@ -41,6 +41,8 @@ nonisolated final class OCRServiceClient: @unchecked Sendable {
         /// in this process can hang and take every later request with it:
         /// the fast model only.
         case fastWithoutService
+        /// Accurate OCR is turned off in Settings: the fast model only.
+        case fastByPreference
     }
 
     struct Timing: Sendable {
@@ -141,8 +143,15 @@ nonisolated final class OCRServiceClient: @unchecked Sendable {
     func recognize(cgImage: CGImage,
                    preferredLanguages: [String] = VisionOCR.userLanguages(),
                    includeCharacterBoxes: Bool = false,
+                   accurate: Bool = true,
                    completion: @escaping ([OCRTextObservation], Error?, Route) -> Void) {
         let finish = Finish(completion)
+        guard accurate else {
+            queue.async { [self] in
+                runFast(cgImage, languages: preferredLanguages) { finish($0, $1, .fastByPreference) }
+            }
+            return
+        }
         guard serviceName != nil else {
             runInProcess(cgImage, finish: finish)
             return

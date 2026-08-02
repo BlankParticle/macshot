@@ -1,8 +1,17 @@
 import CoreGraphics
+import Foundation
 
 // App-only entry points. VisionOCR.swift is also compiled into the OCR service,
 // which must not know about the client that talks to it.
 extension VisionOCR {
+
+    /// Off by default: the fast model is quick and good enough for most text.
+    /// On, requests go through the accurate OCR service.
+    static let accurateRecognitionKey = "accurateOCREnabled"
+
+    nonisolated static var accurateRecognitionEnabled: Bool {
+        UserDefaults.standard.bool(forKey: accurateRecognitionKey)
+    }
 
     /// All consumers share the same recovery path, including geometry-based tools.
     /// Pass `includeCharacterBoxes` when the caller needs `boundingBox(for:)`
@@ -12,7 +21,8 @@ extension VisionOCR {
         includeCharacterBoxes: Bool = false,
         completionHandler: @escaping ([OCRTextObservation], Error?) -> Void
     ) {
-        OCRServiceClient.shared.recognize(cgImage: cgImage, includeCharacterBoxes: includeCharacterBoxes) { lines, error, _ in
+        OCRServiceClient.shared.recognize(cgImage: cgImage, includeCharacterBoxes: includeCharacterBoxes,
+                                          accurate: accurateRecognitionEnabled) { lines, error, _ in
             completionHandler(lines, error)
         }
     }
