@@ -286,6 +286,7 @@
 "Show shortcuts in tooltips" = "ツールチップにショートカットを表示";
 "OCR Capture:" = "OCR キャプチャ:";
 "OCR & QR Capture:" = "OCR & QR キャプチャ:";
+"Accurate OCR (slower)" = "Accurate OCR (slower)";
 "Show window + copy to clipboard" = "ウインドウを表示 + クリップボードにコピー";
 "Show window only" = "ウインドウのみ表示";
 "Copy to clipboard only" = "クリップボードにコピーのみ";

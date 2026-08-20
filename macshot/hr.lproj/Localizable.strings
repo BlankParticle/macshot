@@ -298,6 +298,7 @@
 "Reset" = "Poništi";
 "OCR Capture:" = "OCR snimanje:";
 "OCR & QR Capture:" = "OCR i QR snimanje:";
+"Accurate OCR (slower)" = "Accurate OCR (slower)";
 "Show window + copy to clipboard" = "Prikaži prozor + kopiraj u međuspremnik";
 "Show window only" = "Samo prikaži prozor";
 "Copy to clipboard only" = "Samo kopiraj u međuspremnik";

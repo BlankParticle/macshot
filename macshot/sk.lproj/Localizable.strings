@@ -298,6 +298,7 @@
 "Reset" = "Resetovať";
 "OCR Capture:" = "OCR zachytenie:";
 "OCR & QR Capture:" = "OCR a QR zachytenie:";
+"Accurate OCR (slower)" = "Accurate OCR (slower)";
 "Show window + copy to clipboard" = "Zobraziť okno + kopírovať do schránky";
 "Show window only" = "Zobraziť len okno";
 "Copy to clipboard only" = "Kopírovať len do schránky";

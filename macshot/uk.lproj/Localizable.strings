@@ -298,6 +298,7 @@
 "Reset" = "Скинути";
 "OCR Capture:" = "Захоплення OCR:";
 "OCR & QR Capture:" = "Захоплення OCR і QR:";
+"Accurate OCR (slower)" = "Accurate OCR (slower)";
 "Show window + copy to clipboard" = "Показати вікно + копіювати до буфера обміну";
 "Show window only" = "Лише показати вікно";
 "Copy to clipboard only" = "Лише копіювати до буфера обміну";

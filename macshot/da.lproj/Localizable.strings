@@ -289,6 +289,7 @@
 "Reset" = "Nulstil";
 "OCR Capture:" = "OCR-optagelse:";
 "OCR & QR Capture:" = "OCR- & QR-optagelse:";
+"Accurate OCR (slower)" = "Accurate OCR (slower)";
 "Show window + copy to clipboard" = "Vis vindue + kopi\U00E9r til udklipsholder";
 "Show window only" = "Vis kun vindue";
 "Copy to clipboard only" = "Kopi\U00E9r kun til udklipsholder";

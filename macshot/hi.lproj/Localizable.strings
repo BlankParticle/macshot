@@ -297,6 +297,7 @@
 "Enter any SF Symbol name (e.g. camera.fill) or pick a preset. Browse names in Apple's SF Symbols app. Invalid names fall back to the default icon." = "कोई भी SF Symbol नाम दर्ज करें (उदा. camera.fill) या एक प्रीसेट चुनें। Apple के SF Symbols ऐप में नाम ब्राउज़ करें। अमान्य नाम डिफ़ॉल्ट आइकन पर वापस आ जाते हैं।";
 "OCR Capture:" = "OCR कैप्चर:";
 "OCR & QR Capture:" = "OCR और QR कैप्चर:";
+"Accurate OCR (slower)" = "Accurate OCR (slower)";
 "Show window + copy to clipboard" = "विंडो दिखाएँ + क्लिपबोर्ड पर कॉपी करें";
 "Show window only" = "केवल विंडो दिखाएँ";
 "Copy to clipboard only" = "केवल क्लिपबोर्ड पर कॉपी करें";

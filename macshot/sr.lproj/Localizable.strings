@@ -298,6 +298,7 @@
 "Reset" = "Ресетуј";
 "OCR Capture:" = "OCR снимање:";
 "OCR & QR Capture:" = "OCR и QR снимање:";
+"Accurate OCR (slower)" = "Accurate OCR (slower)";
 "Show window + copy to clipboard" = "Прикажи прозор + копирај у оставу";
 "Show window only" = "Само прикажи прозор";
 "Copy to clipboard only" = "Само копирај у оставу";

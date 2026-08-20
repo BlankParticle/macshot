@@ -299,6 +299,7 @@
 "Save + copy to clipboard" = "حفظ + نسخ إلى الحافظة";
 "OCR Action" = "إجراء OCR";
 "OCR & QR Capture:" = "التقاط OCR و QR:";
+"Accurate OCR (slower)" = "Accurate OCR (slower)";
 "OCR & QR" = "OCR و QR";
 "Text & QR Recognition" = "التعرف على النص و QR";
 "Capture OCR & QR" = "التقاط OCR و QR";

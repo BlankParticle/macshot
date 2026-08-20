@@ -301,6 +301,7 @@
 "Enter any SF Symbol name (e.g. camera.fill) or pick a preset. Browse names in Apple's SF Symbols app. Invalid names fall back to the default icon." = "Masukkan mana-mana nama SF Symbol (cth. camera.fill) atau pilih pratetap. Layari nama dalam aplikasi SF Symbols Apple. Nama tidak sah akan kembali ke ikon lalai.";
 "OCR Capture:" = "Tangkapan OCR:";
 "OCR & QR Capture:" = "Tangkapan OCR & QR:";
+"Accurate OCR (slower)" = "Accurate OCR (slower)";
 "Save action:" = "Tindakan simpan:";
 "Ask where to save" = "Tanya lokasi simpan";
 "Save to default folder" = "Simpan ke folder lalai";

@@ -289,6 +289,7 @@
 "Reset" = "Nollaa";
 "OCR Capture:" = "OCR-kaappaus:";
 "OCR & QR Capture:" = "OCR- & QR-kaappaus:";
+"Accurate OCR (slower)" = "Accurate OCR (slower)";
 "Show window + copy to clipboard" = "Näytä ikkuna + kopioi leikepöydälle";
 "Show window only" = "Näytä vain ikkuna";
 "Copy to clipboard only" = "Kopioi vain leikepöydälle";

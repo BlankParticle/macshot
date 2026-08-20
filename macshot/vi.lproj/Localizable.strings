@@ -300,6 +300,7 @@
 "Reset" = "Đặt lại";
 "OCR Capture:" = "Chụp OCR:";
 "OCR & QR Capture:" = "Chụp OCR & QR:";
+"Accurate OCR (slower)" = "Accurate OCR (slower)";
 "Show window + copy to clipboard" = "Hiện cửa sổ + sao chép vào bộ nhớ tạm";
 "Show window only" = "Chỉ hiện cửa sổ";
 "Copy to clipboard only" = "Chỉ sao chép vào bộ nhớ tạm";

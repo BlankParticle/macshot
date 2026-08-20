@@ -299,6 +299,7 @@
 "Save + copy to clipboard" = "Kaydet + panoya kopyala";
 "OCR Action" = "OCR Eylemi";
 "OCR & QR Capture:" = "OCR ve QR Yakalama:";
+"Accurate OCR (slower)" = "Accurate OCR (slower)";
 "OCR & QR" = "OCR ve QR";
 "Text & QR Recognition" = "Metin ve QR Tanıma";
 "Capture OCR & QR" = "OCR ve QR Yakala";

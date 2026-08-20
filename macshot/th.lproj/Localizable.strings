@@ -300,6 +300,7 @@
 "Reset" = "รีเซ็ต";
 "OCR Capture:" = "การจับภาพ OCR:";
 "OCR & QR Capture:" = "การจับภาพ OCR และ QR:";
+"Accurate OCR (slower)" = "Accurate OCR (slower)";
 "Show window + copy to clipboard" = "แสดงหน้าต่าง + คัดลอกไปยังคลิปบอร์ด";
 "Show window only" = "แสดงหน้าต่างเท่านั้น";
 "Copy to clipboard only" = "คัดลอกไปยังคลิปบอร์ดเท่านั้น";

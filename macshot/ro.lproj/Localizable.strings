@@ -289,6 +289,7 @@
 "Accent color:" = "Culoare accent:";
 "Icon color:" = "Culoare pictograma:";
 "Background color:" = "Culoare fundal:";
+"Accurate OCR (slower)" = "Accurate OCR (slower)";
 "Reset" = "Resetează";
 "OCR Capture:" = "Captură OCR:";
 "Show window + copy to clipboard" = "Afișează fereastra + copiază în clipboard";

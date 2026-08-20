@@ -295,6 +295,7 @@
 "Reset" = "Zurücksetzen";
 "OCR Capture:" = "OCR-Aufnahme:";
 "OCR & QR Capture:" = "OCR & QR-Aufnahme:";
+"Accurate OCR (slower)" = "Accurate OCR (slower)";
 "Show window + copy to clipboard" = "Fenster anzeigen + in Zwischenablage kopieren";
 "Show window only" = "Nur Fenster anzeigen";
 "Copy to clipboard only" = "Nur in Zwischenablage kopieren";

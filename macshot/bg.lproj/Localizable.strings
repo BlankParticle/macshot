@@ -298,6 +298,7 @@
 "Reset" = "Нулиране";
 "OCR Capture:" = "OCR заснемане:";
 "OCR & QR Capture:" = "OCR и QR заснемане:";
+"Accurate OCR (slower)" = "Accurate OCR (slower)";
 "Show window + copy to clipboard" = "Показване на прозорец + копиране в клипборда";
 "Show window only" = "Само показване на прозорец";
 "Copy to clipboard only" = "Само копиране в клипборда";

@@ -286,6 +286,7 @@
 "Show shortcuts in tooltips" = "툴팁에 단축키 표시";
 "OCR Capture:" = "OCR 캡처:";
 "OCR & QR Capture:" = "OCR & QR 캡처:";
+"Accurate OCR (slower)" = "Accurate OCR (slower)";
 "Show window + copy to clipboard" = "윈도우 표시 + 클립보드에 복사";
 "Show window only" = "윈도우만 표시";
 "Copy to clipboard only" = "클립보드에만 복사";

@@ -300,6 +300,7 @@
 "Reset" = "重置";
 "OCR Capture:" = "OCR 擷取：";
 "OCR & QR Capture:" = "OCR 與 QR 擷取：";
+"Accurate OCR (slower)" = "Accurate OCR (slower)";
 "Show window + copy to clipboard" = "顯示視窗 + 拷貝至剪貼簿";
 "Show window only" = "僅顯示視窗";
 "Copy to clipboard only" = "僅拷貝至剪貼簿";

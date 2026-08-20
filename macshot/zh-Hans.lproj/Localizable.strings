@@ -286,6 +286,7 @@
 "Show shortcuts in tooltips" = "在工具提示中显示快捷键";
 "OCR Capture:" = "OCR 捕获:";
 "OCR & QR Capture:" = "OCR & QR 捕获:";
+"Accurate OCR (slower)" = "Accurate OCR (slower)";
 "Show window + copy to clipboard" = "显示窗口 + 拷贝到剪贴板";
 "Show window only" = "仅显示窗口";
 "Copy to clipboard only" = "仅拷贝到剪贴板";

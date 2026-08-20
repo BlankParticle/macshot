@@ -302,6 +302,7 @@
 "Save + copy to clipboard" = "সংরক্ষণ + ক্লিপবোর্ডে কপি";
 "OCR Action" = "OCR অ্যাকশন";
 "OCR & QR Capture:" = "OCR ও QR ক্যাপচার:";
+"Accurate OCR (slower)" = "Accurate OCR (slower)";
 
 /* Capture Presets — aspect ratio / resolution */
 "Aspect ratio & resolution presets" = "অ্যাসপেক্ট অনুপাত ও রেজোলিউশন প্রিসেট";

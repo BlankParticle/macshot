@@ -298,6 +298,7 @@
 "Reset" = "Сбросить";
 "OCR Capture:" = "Захват OCR:";
 "OCR & QR Capture:" = "Захват OCR и QR:";
+"Accurate OCR (slower)" = "Accurate OCR (slower)";
 "Show window + copy to clipboard" = "Показать окно и скопировать";
 "Show window only" = "Только показать окно";
 "Copy to clipboard only" = "Только скопировать";
